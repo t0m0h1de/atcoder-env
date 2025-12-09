@@ -1,0 +1,25 @@
+# Nix
+result*
+.direnv/
+
+# npm (for atcoder-cli)
+.npm-global/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# C++ Executables
+# The build task creates an executable with the same name as the source file.
+# These should be ignored, but a generic rule is difficult.
+# Add executable names manually if needed, or use a pattern like below if you place them in a specific dir.
+# bin/
+
+# online-judge-tools
+tests/
+
+# VSCode
+.vscode/.history
